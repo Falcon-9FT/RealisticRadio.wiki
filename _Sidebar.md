@@ -1,24 +1,26 @@
 **[[RealisticRadio|Home]]**
 
-**Начало**
-- [[Установка]]
-- [[Окно мода]]
+**Getting started**
+- [[Installation]]
+- [[Mod Window]]
 
-**Модель связи**
-- [[Бюджет линии]]
-- [[Антенны]]
-- [[Трасса]]
-- [[Шум приёмника]]
-- [[Скорость и модуляция]]
+**Link model**
+- [[Link Budget]]
+- [[Antennas]]
+- [[Signal Path]]
+- [[Receiver Noise]]
+- [[Data Rate and Modulation]]
 
-**Сеть**
-- [[Наземные станции]]
-- [[CommNet и маршруты]]
-- [[Масштаб системы]]
+**Network**
+- [[Ground Stations]]
+- [[CommNet and Routing]]
+- [[System Scale]]
 
-**Игра**
-- [[Передача науки]]
-- [[Уровни сложности]]
+**Gameplay**
+- [[Science Transmission]]
+- [[Difficulty Levels]]
 
-**Разработчикам**
-- [[Конфигурация антенн]]
+**For developers**
+- [[Antenna Configuration]]
+
+**[[Русская версия|Главная]]**

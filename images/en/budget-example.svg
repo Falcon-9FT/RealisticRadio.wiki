@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Example: RA-2 at asteroid Ida → Madrid DSS-56, S-band 2250 MHz">
+<style>
+  .bg{fill:#fcfcfb}.t1{fill:#0b0b0b}.t2{fill:#52514e}.grid{stroke:#e4e3df}.axis{stroke:#9a9993}
+  .s1{stroke:#2a78d6}.s2{stroke:#eb6834}.s3{stroke:#1baf7a}.s4{stroke:#6250d6}
+  .f1{fill:#2a78d6}.f2{fill:#eb6834}.f3{fill:#1baf7a}.f4{fill:#6250d6}.fn{fill:#9a9993}
+  .mark{stroke:#52514e}.halo{stroke:#fcfcfb}
+  text{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#1a1a19}.t1{fill:#f0efec}.t2{fill:#c3c2b7}.grid{stroke:#33332f}.axis{stroke:#6d6c66}
+    .s1{stroke:#3987e5}.s2{stroke:#d95926}.s3{stroke:#199e70}.s4{stroke:#9085e9}
+    .f1{fill:#3987e5}.f2{fill:#d95926}.f3{fill:#199e70}.f4{fill:#9085e9}.fn{fill:#6d6c66}
+    .mark{stroke:#c3c2b7}.halo{stroke:#1a1a19}
+  }
+</style>
+<rect class="bg" x="0" y="0" width="760" height="440" rx="8"/>
+<text class="t1" x="70" y="26" font-size="16" font-weight="600">Example: RA-2 at asteroid Ida → Madrid DSS-56, S-band 2250 MHz</text>
+<text class="t2" x="70" y="46" font-size="12">148 million km in Sol Quarter = 592 million km real. P_rx = −165.9 dBm, kT (32 K) = −183.55 dBm/Hz, C/N0 = 17.65 dB-Hz</text>
+<line class="grid" x1="70" y1="384" x2="736" y2="384" stroke-width="1"/>
+<text class="t2" x="62" y="388" font-size="11" text-anchor="end">−240</text>
+<line class="grid" x1="70" y1="344.75" x2="736" y2="344.75" stroke-width="1"/>
+<text class="t2" x="62" y="348.75" font-size="11" text-anchor="end">−200</text>
+<line class="grid" x1="70" y1="305.5" x2="736" y2="305.5" stroke-width="1"/>
+<text class="t2" x="62" y="309.5" font-size="11" text-anchor="end">−160</text>
+<line class="grid" x1="70" y1="266.25" x2="736" y2="266.25" stroke-width="1"/>
+<text class="t2" x="62" y="270.25" font-size="11" text-anchor="end">−120</text>
+<line class="grid" x1="70" y1="227" x2="736" y2="227" stroke-width="1"/>
+<text class="t2" x="62" y="231" font-size="11" text-anchor="end">−80</text>
+<line class="grid" x1="70" y1="187.75" x2="736" y2="187.75" stroke-width="1"/>
+<text class="t2" x="62" y="191.75" font-size="11" text-anchor="end">−40</text>
+<line class="grid" x1="70" y1="148.5" x2="736" y2="148.5" stroke-width="1"/>
+<text class="t2" x="62" y="152.5" font-size="11" text-anchor="end">0</text>
+<line class="grid" x1="70" y1="109.25" x2="736" y2="109.25" stroke-width="1"/>
+<text class="t2" x="62" y="113.25" font-size="11" text-anchor="end">40</text>
+<line class="grid" x1="70" y1="70" x2="736" y2="70" stroke-width="1"/>
+<text class="t2" x="62" y="74" font-size="11" text-anchor="end">80</text>
+<line class="axis" x1="70" y1="384" x2="736" y2="384" stroke-width="1"/>
+<text class="t2" x="403" y="428" font-size="12" text-anchor="middle"></text>
+<text class="t2" x="16" y="227" font-size="12" text-anchor="middle" transform="rotate(-90 16 227)">Level, dBm</text>
+<rect class="fn" x="83.32" y="109.25" width="47.36" height="274.75" rx="3"/>
+<line class="mark" x1="130.68" y1="109.25" x2="157.32" y2="109.25" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="107" y="103.25" font-size="11" text-anchor="middle">40 dBm</text>
+<text class="t2" x="107" y="400" font-size="10.5" text-anchor="middle">Transmitter</text>
+<text class="t2" x="107" y="413" font-size="10.5" text-anchor="middle">10 W</text>
+<rect class="f2" x="157.32" y="109.25" width="47.36" height="2" rx="3"/>
+<line class="mark" x1="204.68" y1="109.64" x2="231.32" y2="109.64" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="181" y="103.25" font-size="11" text-anchor="middle">−0.4 dB</text>
+<text class="t2" x="181" y="400" font-size="10.5" text-anchor="middle">Matching</text>
+<rect class="f1" x="231.32" y="89.63" width="47.36" height="20.02" rx="3"/>
+<line class="mark" x1="278.68" y1="89.63" x2="305.32" y2="89.63" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="255" y="83.63" font-size="11" text-anchor="middle">+20.4 dB</text>
+<text class="t2" x="255" y="400" font-size="10.5" text-anchor="middle">Antenna</text>
+<text class="t2" x="255" y="413" font-size="10.5" text-anchor="middle">⌀0.6 m</text>
+<rect class="f2" x="305.32" y="89.63" width="47.36" height="269.78" rx="3"/>
+<line class="mark" x1="352.68" y1="359.4" x2="379.32" y2="359.4" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="329" y="83.63" font-size="11" text-anchor="middle">−274.93 dB</text>
+<text class="t2" x="329" y="400" font-size="10.5" text-anchor="middle">Free</text>
+<text class="t2" x="329" y="413" font-size="10.5" text-anchor="middle">space</text>
+<rect class="f2" x="379.32" y="359.4" width="47.36" height="2" rx="3"/>
+<line class="mark" x1="426.68" y1="359.45" x2="453.32" y2="359.45" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="403" y="353.4" font-size="11" text-anchor="middle">−0.05 dB</text>
+<text class="t2" x="403" y="400" font-size="10.5" text-anchor="middle">Atmosphere</text>
+<rect class="f2" x="453.32" y="359.45" width="47.36" height="6.28" rx="3"/>
+<line class="mark" x1="500.68" y1="365.73" x2="527.32" y2="365.73" stroke-width="1" stroke-dasharray="2 2"/>
+<text class="t1" x="477" y="353.45" font-size="11" text-anchor="middle">−6.4 dB</text>
+<text class="t2" x="477" y="400" font-size="10.5" text-anchor="middle">Corona</text>
+<rect class="f1" x="527.32" y="311.29" width="47.36" height="54.44" rx="3"/>
+<text class="t1" x="551" y="305.29" font-size="11" text-anchor="middle">+55.48 dB</text>
+<text class="t2" x="551" y="400" font-size="10.5" text-anchor="middle">Antenna</text>
+<text class="t2" x="551" y="413" font-size="10.5" text-anchor="middle">DSS-56, 34 m</text>
+<rect class="f4" x="601.32" y="311.29" width="47.36" height="72.71" rx="3"/>
+<text class="t1" x="625" y="305.29" font-size="11" text-anchor="middle">−165.9 dBm</text>
+<text class="t2" x="625" y="400" font-size="10.5" text-anchor="middle">Signal</text>
+<text class="t2" x="625" y="413" font-size="10.5" text-anchor="middle">P_rx</text>
+<rect class="fn" x="675.32" y="328.61" width="47.36" height="55.39" rx="3"/>
+<text class="t1" x="699" y="322.61" font-size="11" text-anchor="middle">−183.55 dBm/Hz</text>
+<text class="t2" x="699" y="400" font-size="10.5" text-anchor="middle">Noise</text>
+<text class="t2" x="699" y="413" font-size="10.5" text-anchor="middle">kT, per 1 Hz</text>
+<rect class="fn" x="436" y="50" width="12" height="12" rx="2"/>
+<text class="t1" x="453" y="60" font-size="11">level</text>
+<rect class="f1" x="511" y="50" width="12" height="12" rx="2"/>
+<text class="t1" x="528" y="60" font-size="11">gain</text>
+<rect class="f2" x="586" y="50" width="12" height="12" rx="2"/>
+<text class="t1" x="603" y="60" font-size="11">loss</text>
+<rect class="f4" x="661" y="50" width="12" height="12" rx="2"/>
+<text class="t1" x="678" y="60" font-size="11">signal</text>
+</svg>

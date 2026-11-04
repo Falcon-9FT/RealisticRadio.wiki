@@ -1,31 +1,42 @@
 # RealisticRadio
 
-RealisticRadio заменяет стоковую модель связи Kerbal Space Program 1.12 расчётом энергетического бюджета
-радиолинии. Связь каждого участка - между аппаратом и наземной станцией или между двумя аппаратами - определяется
-мощностью передатчика, антеннами, потерями на трассе и шумовой температурой приёмника. Из отношения C/N0
-получается режим модуляции и кодирования, а из него - скорость передачи данных.
+*[[Русская версия|Главная]]*
 
-## Разделы
+RealisticRadio replaces the stock communications model of Kerbal Space Program 1.12 with a radio link budget. Each hop,
+whether between a vessel and a ground station or between two vessels, is decided by transmitter power, antennas, path
+loss and receiver noise temperature. The resulting C/N0 selects a modulation and coding mode, and that mode gives the
+data rate.
 
-**Начало**
-- [[Установка]]
-- [[Окно мода]]
+The in-game interface is currently in Russian. These pages give the English name of each control followed by the Russian
+label you see in the game.
 
-**Модель связи**
-- [[Бюджет линии]] - общая схема расчёта
-- [[Антенны]] - усиление, диаграмма направленности, согласование
-- [[Трасса]] - свободное пространство, дифракция на телах, атмосфера, солнечная корона
-- [[Шум приёмника]] - тракт, небо, Солнце и планеты в луче, атмосфера
-- [[Скорость и модуляция]] - режимы модуляции и кодирования, нижний предел связи
+## Contents
 
-**Сеть**
-- [[Наземные станции]] - список и формат `DsnStations.cfg`
-- [[CommNet и маршруты]] - как расчёт решает линии CommNet
-- [[Масштаб системы]] - Sol, Real Solar System, система Кербола
+**Getting started**
+- [[Installation]]
+- [[Mod Window]]
 
-**Игра**
-- [[Передача науки]]
-- [[Уровни сложности]]
+**Link model**
+- [[Link Budget]]: the overall calculation
+- [[Antennas]]: gain, radiation pattern, matching
+- [[Signal Path]]: free space, diffraction on bodies, atmosphere, solar corona
+- [[Receiver Noise]]: receive chain, sky, Sun and planets in the beam, atmosphere
+- [[Data Rate and Modulation]]: modulation and coding modes, the lower limit of a link
 
-**Разработчикам**
-- [[Конфигурация антенн]] - `Antennas.cfg`, модули `ModuleRadioLink` и `ModuleRadioAntenna`, антенны других модов
+**Network**
+- [[Ground Stations]]: station list and the `DsnStations.cfg` format
+- [[CommNet and Routing]]: how the calculation decides CommNet links
+- [[System Scale]]: Sol, Real Solar System, Kerbol system
+
+**Gameplay**
+- [[Science Transmission]]
+- [[Difficulty Levels]]
+
+**For developers**
+- [[Antenna Configuration]]: `Antennas.cfg`, the `ModuleRadioLink` and `ModuleRadioAntenna` modules, antennas from other
+  mods
+
+## Add-on
+
+**RealisticRadioPlus** is a separate mod built on RealisticRadio: an emulated SDR receiver, mission control with a command
+link, and a data network through relays. It requires this mod.

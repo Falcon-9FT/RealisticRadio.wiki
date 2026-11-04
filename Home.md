@@ -7,8 +7,7 @@ whether between a vessel and a ground station or between two vessels, is decided
 loss and receiver noise temperature. The resulting C/N0 selects a modulation and coding mode, and that mode gives the
 data rate.
 
-The in-game interface is currently in Russian. These pages give the English name of each control followed by the Russian
-label you see in the game.
+The interface is available in English and Russian and follows the game's language (see [[Installation]]).
 
 ## Contents
 

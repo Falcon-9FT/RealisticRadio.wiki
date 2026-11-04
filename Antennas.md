@@ -33,8 +33,7 @@ classes of antenna that behave differently in the game.
 - The beam ranges from tens of degrees (helix, about 51°) to a fraction of a degree (a ⌀2.5 m X-band dish, about 1°).
 - **The antenna axis is the part axis.** If the direction to the station or relay moves off that axis, gain drops according
   to the F.699 pattern (below). The vessel has to be turned with its antenna towards the target, for example with SAS modes.
-- **Tracking.** The antenna menu has a Tracking toggle («Сопровождение»), switching between along the part axis («по оси
-  детали») and following the target («следит за целью»). Tracking stands for a gimbal mount: the antenna holds the target
+- **Tracking.** The antenna menu has a Tracking toggle, switching between along part axis and follows target. Tracking stands for a gimbal mount: the antenna holds the target
   itself, with no pointing loss.
 - For a vessel in the background (not loaded) the orientation is unknown, so the antenna is treated as pointed.
 - Noise: only bodies in the beam count fully; bodies off to the side are attenuated by the pattern. The Sun inside the beam

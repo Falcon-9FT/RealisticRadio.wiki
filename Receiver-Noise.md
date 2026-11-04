@@ -67,5 +67,5 @@ elevation costs decibels even with nothing in the way.
 
 ## Result
 
-The Link tab («Линия связи») breaks down the noise of each hop: receive chain + sky + bodies in the beam + atmosphere = T_sys.
+The Link tab breaks down the noise of each hop: receive chain + sky + bodies in the beam + atmosphere = T_sys.
 The figure of merit of the receiving system is shown as `G/T = G_rx − L_feed − 10·lg T_sys` (dB/K).

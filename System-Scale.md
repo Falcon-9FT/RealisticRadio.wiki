@@ -35,6 +35,5 @@ also shorter in a shrunken system, so a stretched delay would be longer than in 
 
 ## Where to see it
 
-The detected system and factor are written to the log (`[RealisticRadio] Масштаб системы: ...`) and shown in the Link tab
-(«Линия связи»), for example: «Система: Sol (Quarter) - потери на трассе как на расстоянии в 4 раза больше» (System: Sol
-(Quarter), path loss as over a distance 4 times greater).
+The detected system and factor are written to the log (`[RealisticRadio] System scale: ...`) and shown in the Link tab, for
+example: "System: Sol (Quarter); path loss as over a distance 4 times greater".

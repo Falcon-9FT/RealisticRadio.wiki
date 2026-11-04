@@ -23,8 +23,8 @@ One station receives the data while another can send the commands. If the receiv
 spacecraft's band (Madrid DSS-63, for example, has no S-band transmitter) or lacks the power, the best station of the network
 that can reach the spacecraft sends the commands. This is how three-way operation works in the real DSN.
 
-In the mod window this appears as a line starting «Команды: с …» (Commands from …), and in the Link tab as «Трёхсторонний
-режим: данные принимает …, команды посылает …» (Three-way mode: data received by …, commands sent by …).
+In the mod window this appears as a line starting "Commands: from …", and in the Link tab as "Three-way mode: data received
+by …, commands sent by …".
 
 ## Choosing a route
 

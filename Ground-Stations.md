@@ -52,6 +52,7 @@ REALISTIC_RADIO_DSN
     Station
     {
         name = Madrid DSS-63
+        displayName = #my_station_madrid
         body = Earth
         lat = 40.43121
         lon = -4.24801
@@ -65,11 +66,10 @@ REALISTIC_RADIO_DSN
 }
 ```
 
-Station names in the shipped config are currently in Russian; `name` is free text.
-
 | Field | Meaning |
 |---|---|
-| `name` | display name |
+| `name` | permanent station identifier, also the display name if `displayName` is not set |
+| `displayName` | optional display name: a localization tag or plain text |
 | `body` | body (`Earth`, `Kerbin`...) |
 | `lat`, `lon` | coordinates, degrees |
 | `altitude` | antenna height above sea level, m |

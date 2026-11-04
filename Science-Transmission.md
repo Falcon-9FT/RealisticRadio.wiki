@@ -11,16 +11,15 @@ RealisticRadio replaces it with its own queue.
 - 1 Mit of science data is 1 megabit. A 10 Mit experiment over a 40 bit/s link takes about 70 hours.
 - With no link, transmission pauses and resumes when the link returns.
 
-Start a transmission as usual: with Transmit in the experiment window, or with the transmit button («Передать науку») in the
-antenna menu, which sends all the vessel's data. Non-rerunnable instruments stop working after transmission until a scientist
+Start a transmission as usual: with Transmit in the experiment window, or with Transmit science in the antenna menu, which sends all the vessel's data. Non-rerunnable instruments stop working after transmission until a scientist
 resets them, and the mod asks for confirmation first.
 
 ## Whole or in parts
 
 A button in the antenna menu sets this (one setting for the whole vessel):
 
-- **Whole** («целиком»): science is credited when the entire file has arrived.
-- **In parts** («по частям»): the file is split into 10 parts, and science for each is credited as soon as it arrives. On a
+- **Whole**: science is credited when the entire file has arrived.
+- **In parts**: the file is split into 10 parts, and science for each is credited as soon as it arrives. On a
   slow link science arrives right away, and a dropout does not destroy what has already arrived.
 
 The science value matches stock transmission: the instrument's transmission share and transmission bonus.
@@ -39,11 +38,11 @@ applies only to loaded vessels.
 
 ## Window and controls
 
-The mod window (Vessel tab, «Передача науки» section) shows the mode, transmitter power draw, state, data rate, remaining
+The mod window (Vessel tab, Science transmission section) shows the mode, transmitter power draw, state, data rate, remaining
 volume and time, and each file with its progress. It also has:
 
-- **Pause / Resume** («Пауза» / «Продолжить»): the vessel's whole queue (the antenna menu has the same button);
-- **Cancel** («Отменить»): what has not arrived returns to a science container on board (loaded vessels only, and only if the
+- **Pause / Resume**: the vessel's whole queue (the antenna menu has the same button);
+- **Cancel**: what has not arrived returns to a science container on board (loaded vessels only, and only if the
   container has room).
 
 ## Transmitter selection

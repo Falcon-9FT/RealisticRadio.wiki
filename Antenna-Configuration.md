@@ -31,7 +31,7 @@ If `frequencyMHz` is not set, the parameters are chosen automatically (see below
 | `antennaGain`, `beamwidth` | gain and beam of a whip, helix or array |
 | `noiseTemperature` | receive chain noise, K (150 K if unset) |
 | `lnbDefaultMHz` | receive converter local oscillator (for SDR reception in RealisticRadioPlus); 0 means no converter |
-| `kind` | type name for windows (free text) |
+| `kind` | type name for windows: plain text or a localization tag |
 
 ## Example
 

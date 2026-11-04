@@ -81,5 +81,5 @@ How these hops combine into a CommNet route is covered in [[CommNet and Routing]
 
 ## Where to see the calculation
 
-The Link tab («Линия связи») of the mod window shows every term for each hop down and up, and lists the stations that hear
+The Link tab of the mod window shows every term for each hop down and up, and lists the stations that hear
 the vessel directly. See [[Mod Window]].
